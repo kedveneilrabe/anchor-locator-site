@@ -26,7 +26,7 @@
     <nav class="nav" id="site-nav" aria-label="Main">
       <a href="#how">How it works</a>
       <a href="#recorder">Recorder</a>
-      <a href="#pricing">Pricing</a>
+      <a href="#free">Free</a>
       <a href="#audit">Locator Audit</a>
       <a href="#faq">FAQ</a>
       <a class="btn btn-primary btn-sm" href="https://chromewebstore.google.com/detail/blaibbahmbkdkdgkabjlbpgdcldlmadg" target="_blank" rel="noopener">Add to Chrome</a>
@@ -160,9 +160,9 @@
           <li><strong>Cypress</strong> uses CSS selectors through <code>cy.get</code> and <code>cy.contains</code>, with no plugin to install. Recorded passwords are typed with <code>{ log: false }</code>, so they stay out of the Cypress command log.</li>
         </ul>
         <h4 style="margin:18px 0 6px">Change the anchor on any step</h4>
-        <p>The Recorder picks a locator for each step. Don't like it? Click Set anchor on that step, in the main panel or the expanded view, then click any element on the page. The step's locator becomes an XPath relative to your anchor (a <code>cy.contains</code> chain in Cypress). Undo or Reset to auto any time. Changing an anchor doesn't use a free step.</p>
+        <p>The Recorder picks a locator for each step. Don't like it? Click Set anchor on that step, in the main panel or the expanded view, then click any element on the page. The step's locator becomes an XPath relative to your anchor (a <code>cy.contains</code> chain in Cypress). Undo or Reset to auto any time. Changing an anchor doesn't add a step.</p>
         <div class="fw"><span>Playwright <em>TypeScript</em></span><span>Selenium <em>Java · Python · C#</em></span><span>Cypress</span></div>
-        <p style="margin-top:20px">Try it free for 10 recorded steps, with every Recorder feature and all three export formats included. Pro unlocks unlimited steps.</p>
+        <p style="margin-top:20px">Recording is unlimited and free, with every Recorder feature and all three export formats included.</p>
       </div>
       <figure class="shot shot-side"><a href="assets/ui-recorder.png" target="_blank" rel="noopener" title="Open full size"><img src="assets/ui-recorder.png" loading="lazy" width="1800" height="916" alt="Recorder panel showing a recorded flow exported as Playwright TypeScript"></a></figure>
     </div>
@@ -179,79 +179,30 @@ test('recorded test', async ({ page }) =&gt; {
   </div>
 </section>
 
-<section id="pricing" class="section-soft">
+<section id="free" class="section-soft">
   <div class="container">
     <div class="section-head">
-      <span class="kicker">Pricing</span>
-      <h2>Free for every locator feature</h2>
-      <p>Only the Recorder has a limit. Try it with 10 free steps, then go Pro for unlimited recording.</p>
+      <span class="kicker">Free forever</span>
+      <h2>Anchor Locator is free</h2>
+      <p>Every locator feature and unlimited Recorder steps — no Pro plan, no license key, no step limit.</p>
     </div>
-    <div class="plans">
-      <div class="plan">
-        <h3>Free</h3>
-        <p class="sub">Everything you need to build locators.</p>
+    <div class="plans plans-single">
+      <div class="plan featured">
+        <span class="badge">Free forever</span>
+        <h3>Everything included</h3>
+        <p class="sub">Build locators and record full flows at no cost.</p>
         <div class="price"><b>$0</b><span>forever</span></div>
         <ul>
           <li>Free-select anchor: any element</li>
           <li>Axes-based XPath generation</li>
-          <li>Recorder: 10 free steps (lifetime total)</li>
-          <li>Assertions included (they count as steps)</li>
-          <li>Export to Playwright, Selenium and Cypress</li>
-          <li>Everything you record stays exportable</li>
-        </ul>
-<a class="btn btn-ghost btn-block" href="https://chromewebstore.google.com/detail/blaibbahmbkdkdgkabjlbpgdcldlmadg" target="_blank" rel="noopener">Add to Chrome — it's free</a>
-      </div>
-      <div class="plan">
-        <h3>Pro Monthly</h3>
-        <p class="sub">Unlimited Recorder steps, cancel any time.</p>
-        <div class="price"><b>$8</b><span>/ month</span></div>
-        <ul>
-          <li>Everything in Free</li>
           <li>Unlimited Recorder steps</li>
-          <li>Up to 3 browsers per license</li>
-          <li>Works offline up to 7 days between license checks</li>
-          <li>14-day refund, no questions asked</li>
+          <li>Assertions included</li>
+          <li>Export to Playwright, Selenium and Cypress</li>
+          <li>Page data never leaves your browser</li>
+          <li>No ads, no tracking, no license checks</li>
         </ul>
-        <a class="btn btn-ghost btn-block" href="https://anchorlocator.lemonsqueezy.com/checkout/buy/556dce0d-5899-450f-9603-64f5c2063c1e" rel="noopener">Get Pro Monthly</a>
+        <a class="btn btn-primary btn-block" href="https://chromewebstore.google.com/detail/blaibbahmbkdkdgkabjlbpgdcldlmadg" target="_blank" rel="noopener">Add to Chrome — it's free</a>
       </div>
-      <div class="plan featured">
-        <span class="badge">One payment</span>
-        <h3>Pro Lifetime</h3>
-        <p class="sub">Pay once, every future Pro feature included.</p>
-        <div class="price"><b>$49</b><span>lifetime</span></div>
-        <ul>
-          <li>Everything in Pro Monthly</li>
-          <li>One payment, about six months of the monthly price</li>
-          <li>Every future Pro feature included</li>
-          <li>14-day refund, no questions asked</li>
-        </ul>
-        <a class="btn btn-primary btn-block" href="https://anchorlocator.lemonsqueezy.com/checkout/buy/31e232cc-ee20-471f-b88a-bc78eaacc360" rel="noopener">Get Pro Lifetime</a>
-      </div>
-    </div>
-
-    <div class="compare-wrap">
-      <table class="compare">
-        <thead><tr><th>Compare plans</th><th>Free</th><th>Pro</th></tr></thead>
-        <tbody>
-          <tr><td>Price</td><td>$0</td><td><strong>$8/month</strong> or <strong>$49 lifetime</strong></td></tr>
-          <tr><td>Free-select anchor (any element)</td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
-          <tr><td>Axes-based XPath</td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
-          <tr><td>Recorder steps</td><td>10 free steps (lifetime total)</td><td>Unlimited</td></tr>
-          <tr><td>Assertions (visible, text, value, attribute)</td><td><span class="yes">✓</span> count as steps</td><td><span class="yes">✓</span></td></tr>
-          <tr><td>Export to Playwright, Selenium, Cypress</td><td><span class="yes">✓</span> included</td><td><span class="yes">✓</span></td></tr>
-          <tr><td>Everything you've recorded stays exportable</td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
-          <tr><td>Future Pro features</td><td><span class="no" aria-label="Not included">✕</span></td><td><span class="yes">✓</span> Lifetime includes every future Pro feature</td></tr>
-          <tr><td>Refunds</td><td><span class="no" aria-label="Not included">✕</span></td><td>Within 14 days, no questions asked</td></tr>
-          <tr><td>Works offline</td><td><span class="yes">✓</span></td><td>Up to 7 days between license checks</td></tr>
-          <tr><td>Browsers</td><td>No limit</td><td>Up to 3 browsers per license</td></tr>
-          <tr><td>No ads, no tracking</td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="pay-note">
-      <span>Prices in USD. Any applicable tax is calculated at checkout.</span>
-      <span>Payments processed by <strong>Lemon Squeezy</strong>, our merchant of record.</span>
-      <span><a href="refund.html">Refund policy</a></span>
     </div>
   </div>
 </section>
@@ -279,13 +230,12 @@ test('recorded test', async ({ page }) =&gt; {
           <li>A ready-to-run script in your framework, up to 20 steps (assertions count as steps), recorded in your choice of Playwright, Selenium (Java, Python or C#) or Cypress. Secrets appear as environment variables, never as literal values.</li>
           <li><code>notes.md</code>: up to 3 patterns that made the old locators fragile, and how to avoid them in new tests</li>
           <li>One free revision round, requested within 7 days of delivery</li>
-          <li>A Lifetime Pro license key, sent at purchase (works on 3 browsers)</li>
         </ul>
       </div>
       <div class="audit-panel">
         <h3>How it works</h3>
         <ol class="audit-steps">
-          <li>Buy the audit. Your Lifetime Pro key arrives right away, with a link to the intake form.</li>
+          <li>Buy the audit. You'll get a link to the intake form right away.</li>
           <li>Fill in the intake form: your framework, what the flow does, the locators that fail, HTML snippets and marked-up screenshots.</li>
           <li>I confirm your intake is complete. Your 48 hours start then.</li>
           <li>I rebuild your HTML snippets as a local page (or use a public, no-login URL if you have one), and check that each XPath matches exactly 1 element in the HTML you sent.</li>
@@ -322,7 +272,7 @@ test('recorded test', async ({ page }) =&gt; {
 
     <div class="audit-cta">
       <a class="btn btn-primary btn-block" href="https://anchorlocator.lemonsqueezy.com/checkout/buy/a46d8360-af40-434b-8199-7f314beadd9f" rel="noopener">Book a Locator Audit for $79</a>
-      <p class="fine">One page or one flow, up to 15 locators. The 48-hour turnaround starts when your intake is complete. Refunds go through Lemon Squeezy to your original payment method; the included Lifetime Pro license is deactivated on refund, and anything already delivered is yours to keep.</p>
+      <p class="fine">One page or one flow, up to 15 locators. The 48-hour turnaround starts when your intake is complete. Refunds go through Lemon Squeezy to your original payment method; anything already delivered is yours to keep.</p>
     </div>
   </div>
 </section>
@@ -334,16 +284,14 @@ test('recorded test', async ({ page }) =&gt; {
       <h2>Questions, answered</h2>
     </div>
     <div class="faq">
-      <details open><summary>Is it really free?</summary><p>Yes. Every locator feature is free, including free-select anchor and axes-based XPath. The Recorder comes with 10 free steps to try it, with export to Playwright, Selenium and Cypress included. Pro unlocks unlimited Recorder steps.</p></details>
-      <details><summary>What happens after the 10 free Recorder steps?</summary><p>The 10 free steps are a lifetime total, not a per-recording allowance, and the count doesn't reset between recordings. Once you've used them, the Recorder stops adding new steps. Everything you've recorded stays in the extension and can still be exported to Playwright, Selenium or Cypress. All locator features keep working as normal. Upgrade to Pro for unlimited Recorder steps.</p></details>
-      <details><summary>What counts as a step?</summary><p>Each action you record counts as one step, like a click, filling a field or choosing an option. Assertions (element visible, text, value, attribute) count as steps too. After 10 steps, recording new steps needs Pro.</p></details>
-      <details><summary>Monthly or lifetime: which should I pick?</summary><p>$8/month suits trying Pro on a project, and you can cancel any time. $49 lifetime is one payment, about six months of the monthly price. Lifetime includes every future Pro feature.</p></details>
-      <details><summary>Can I get a refund?</summary><p>Yes. Full refund within 14 days of purchase, no questions asked, on both Pro plans. See the <a href="refund.html">refund policy</a>.</p></details>
-      <details><summary>How is payment handled?</summary><p>Payments are handled by Lemon Squeezy, our merchant of record, so your payment details go to Lemon Squeezy and never to us. After checkout you activate Pro in the extension with your license key.</p></details>
-      <details><summary>What happens to my recordings if Pro ends?</summary><p>You keep them, and everything you've recorded stays exportable. New steps need an active Pro plan.</p></details>
+      <details open><summary>Is it really free?</summary><p>Yes. Anchor Locator is free forever: free-select anchor, axes-based XPath, unlimited Recorder steps, and export to Playwright, Selenium and Cypress. There is no Pro plan and no license key.</p></details>
+      <details><summary>Is there a Recorder step limit?</summary><p>No. Recording is unlimited. Assertions (element visible, text, value, attribute) are included too.</p></details>
+      <details><summary>Is there a paid plan?</summary><p>Not for the extension. Locator features and the Recorder stay free. The optional <a href="#audit">Locator Audit</a> is a separate one-time service if you want help rewriting flaky locators.</p></details>
+      <details><summary>Can I get a refund on a Locator Audit?</summary><p>Yes. Full refund within 14 days of purchase, no questions asked. See the <a href="refund.html">refund policy</a>.</p></details>
+      <details><summary>How is Locator Audit payment handled?</summary><p>Audit payments are handled by Lemon Squeezy, our merchant of record, so your payment details go to Lemon Squeezy and never to us.</p></details>
       <details><summary>Which frameworks can I export to, and what locators do they use?</summary><p>Playwright (TypeScript), Selenium (Java, Python, C#) and Cypress. Each export follows its framework's conventions. Selenium uses axes-based XPath. Playwright uses its built-in <code>getBy…</code> locators with an XPath fallback. Cypress uses CSS selectors through <code>cy.get</code> and <code>cy.contains</code>, so there's no XPath plugin to install. The Recorder picks locators automatically, and you can change any step's anchor yourself, with the same free-select flow as the locator panel.</p></details>
-      <details><summary>What about privacy?</summary><p>The extension runs locally and page data never leaves your browser. There are no ads, no tracking and no analytics. The only network call is a license check with Lemon Squeezy, and only for Pro users. Buy buttons in the extension add a fixed label to the checkout link naming which button you clicked, so we can learn which upgrade prompts work. It never includes personal or page data. Details are in the <a href="privacy.html">privacy policy</a>.</p></details>
-      <details><summary>Why does it ask for access to all sites?</summary><p>The extension requests scripting, storage and access to all sites. All-sites access is what lets it build locators and record on whichever page you're testing, since that could be any URL. Storage keeps your recordings and settings in your browser (the free-step counter also syncs through Chrome Sync, if you use it).</p></details>
+      <details><summary>What about privacy?</summary><p>The extension runs locally and page data never leaves your browser. There are no ads, no tracking, no analytics and no license-network calls. Details are in the <a href="privacy.html">privacy policy</a>.</p></details>
+      <details><summary>Why does it ask for access to all sites?</summary><p>The extension requests scripting, storage and access to all sites. All-sites access is what lets it build locators and record on whichever page you're testing, since that could be any URL. Storage keeps your recordings and settings in your browser.</p></details>
       <details><summary>Playwright recommends role-based locators. Why XPath?</summary><p>When role and test-id locators are available, use them (Playwright exports from the Recorder do). The locator panel is for when they aren't: icon buttons with no text, clickable divs, vendor widgets, and apps without test IDs.</p></details>
       <details><summary>How do I get help?</summary><p>Email <a href="mailto:kedveneilrabe@gmail.com">kedveneilrabe@gmail.com</a> and we'll get back to you.</p></details>
     </div>
@@ -374,7 +322,7 @@ test('recorded test', async ({ page }) =&gt; {
         <ul>
           <li><a href="#how">How it works</a></li>
           <li><a href="#recorder">Recorder</a></li>
-          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#free">Free</a></li>
           <li><a href="#audit">Locator Audit</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
@@ -397,7 +345,7 @@ test('recorded test', async ({ page }) =&gt; {
     </div>
     <div class="footer-bottom">
       <span>&copy; <span data-year>2026</span> Kent Rabe. Anchor Locator is an independent product and is not affiliated with Google.</span>
-      <span>Payments processed by Lemon Squeezy, our merchant of record.</span>
+      <span>Locator Audit payments processed by Lemon Squeezy, our merchant of record.</span>
     </div>
   </div>
 </footer>

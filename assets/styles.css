@@ -115,8 +115,9 @@ section{padding:92px 0}
 .fw span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-weight:600;font-size:.9rem}
 .fw span em{font-style:normal;color:var(--muted);font-weight:500}
 
-/* Pricing */
+/* Free / plan cards */
 .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.plans-single{grid-template-columns:minmax(0,420px);justify-content:center}
 .plan{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px;display:flex;flex-direction:column;position:relative}
 .plan.featured{border:2px solid var(--blue);box-shadow:0 24px 50px -24px rgba(59,110,246,.55)}
 .plan .badge{position:absolute;top:-13px;left:30px;background:var(--blue);color:#fff;font-size:.74rem;font-weight:750;letter-spacing:.05em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
